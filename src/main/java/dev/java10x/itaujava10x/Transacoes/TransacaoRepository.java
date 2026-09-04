@@ -47,10 +47,10 @@ public class TransacaoRepository {
                 .summaryStatistics();
         return new EstatisticaDTO(
                 summary.getCount(),
+                summary.getSum(),
                 summary.getAverage(),
                 summary.getMax(),
-                summary.getMin(),
-                summary.getSum());
+                summary.getMin());
     }
 
 
